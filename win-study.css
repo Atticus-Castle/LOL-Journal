@@ -1,0 +1,49 @@
+.win-figure { --win-blue: #9ee6f1; --win-red: #ffab96; }
+.win-figure .intel-option-face { justify-content: center; align-items: center; text-align: center; height: 100%; }
+.win-map { position: relative; isolation: isolate; background: #172727; }
+.win-map img { display: block; width: 100%; height: auto; }
+.win-overlay, .win-diagram { position: absolute; inset: 0; width: 100%; height: 100%; }
+.win-overlay { background: linear-gradient(140deg,#091a270d,#0c1a2333); pointer-events: none; }
+.win-trail-shadow, .win-trail { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.win-trail-shadow { stroke: #13202a; stroke-width: 8; }
+.win-trail { stroke-width: 4.5; stroke-dasharray: 6 6; }
+.win-trail-blue { stroke: var(--win-blue); }
+.win-trail-red { stroke: var(--win-red); }
+.win-wave-blue, .win-wave-red { stroke: #18242a; stroke-width: 1.7; }
+.win-wave-blue { fill: var(--win-blue); }
+.win-wave-red { fill: var(--win-red); }
+.win-blue { --win-team: var(--win-blue); }
+.win-red { --win-team: var(--win-red); }
+.win-pin {
+  position: absolute; width: .72rem; height: .72rem; box-sizing: border-box;
+  transform: translate(-50%,-50%); border-radius: 50%; border: 2px solid #f6f5df;
+  background: var(--win-team); box-shadow: 0 0 0 2px #0b171d, 0 0 0 4px #17252c77;
+}
+.win-pin.win-last { border-color: var(--win-team); background: transparent; box-shadow: 0 0 0 2px #102027, inset 0 0 0 1px #102027; }
+.win-pin span {
+  position: absolute; padding: .16rem .42rem; color: var(--win-team); background: #101c23f5;
+  border-inline-start: 2px solid var(--win-team); white-space: nowrap; font-weight: 600;
+  font-size: clamp(.75rem,1.5vw,.93rem); line-height: 1.4;
+}
+.win-red-top { left: 10.8%; top: 21.8%; }
+.win-red-top span, .win-red-mid span { left: calc(100% + .48rem); bottom: 45%; }
+.win-blue-top { left: 9.5%; top: 30.8%; }
+.win-blue-top span { left: calc(100% + .48rem); top: 45%; }
+.win-red-mid { left: 57.8%; top: 40.9%; }
+.win-blue-mid { left: 47.6%; top: 50.7%; }
+.win-blue-mid span { right: calc(100% + .45rem); top: 65%; }
+.win-key { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; padding: .6rem 1rem; border-block: 1px solid #34444a; }
+.win-key span { display: inline-flex; align-items: center; gap: .4rem; color: #dae2e3; font-size: .85rem; line-height: 1.6; }
+.win-key i { font-style: normal; }
+.win-known, .win-unknown { box-sizing: border-box; width: .7rem; height: .7rem; border: 2px solid #e2d5b5; border-radius: 50%; }
+.win-known { background: #e2d5b5; }
+.win-direction, .win-dots { color: #e6d8b4; font-weight: 700; }
+.win-direction { font-size: 1.1rem; }
+.win-plans { display: grid; gap: .5rem; }
+.win-plans b { color: var(--win-team); margin-right: .65rem; white-space: nowrap; }
+@media (max-width: 520px) {
+  .win-figure .intel-option-face { padding: .5rem .25rem; }
+  .win-key { padding: .55rem .7rem; gap: .3rem .75rem; }
+  .win-key span { font-size: .77rem; }
+  .win-pin span { padding: .1rem .25rem; }
+}
