@@ -1,0 +1,117 @@
+.wave-study {
+  --wave-ink: #d8e1e0;
+  --wave-border: #35454c;
+}
+
+.book-body .wave-study-lead {
+  margin: 1.4rem 0;
+  color: var(--wave-ink);
+}
+
+.wave-study-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1.15rem;
+  margin: 1.5rem 0 .8rem;
+  color: #bdcbd0;
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.wave-study-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.wave-study-legend i {
+  display: inline-block;
+  flex: none;
+}
+
+.wave-key-blue {
+  width: .52rem;
+  height: .52rem;
+  background: #90e0f1;
+  transform: rotate(45deg);
+}
+
+.wave-key-red {
+  width: .55rem;
+  height: .55rem;
+  background: #e8a094;
+  border-radius: 1px;
+}
+
+.wave-key-range {
+  width: 1.25rem;
+  border-top: 2px dashed #f1ac98;
+}
+
+.wave-study-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+}
+
+.wave-study-panel {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--wave-border);
+  background: #121e25;
+}
+
+.guide-topic .wave-study-panel h3 {
+  margin: 0;
+  padding: .72rem 1rem;
+  color: #ece2c9;
+  font-size: 1.13rem;
+  line-height: 1.5;
+}
+
+.wave-study-panel .wave-study-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 400 / 232;
+  overflow: hidden;
+  background: #182928;
+}
+
+.wave-study-map text {
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.wave-study-panel figcaption {
+  margin: 0;
+  padding: .9rem 1rem 1rem;
+  color: #bfcbcd;
+  font-size: .98rem;
+  line-height: 1.8;
+}
+
+.wave-study-panel figcaption strong {
+  display: block;
+  margin-bottom: .2rem;
+  color: #f1e7ce;
+  font-weight: 600;
+}
+
+.book-body .wave-study-credit {
+  margin: .7rem 0 1.8rem;
+  color: #9eafb6;
+  font-size: .8rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px), (min-width: 801px) and (max-width: 1000px) {
+  .wave-study-pair {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

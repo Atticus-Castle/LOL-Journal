@@ -1,0 +1,106 @@
+.book-body .info-study-lead { margin: 1.4rem 0; color: #d8e1e0; }
+
+.intel-figure {
+  --intel-ink: #dbe5e4;
+  --intel-gold: #e7c382;
+  --intel-live: #ff9284;
+  --intel-last: #e7d3ad;
+  --intel-area: #b3e1df;
+  color: var(--intel-ink);
+  margin: 1.6rem 0 2rem;
+  border: 1px solid #405159;
+  background: #111d25;
+}
+
+.intel-switch { min-width: 0; border: 0; padding: 0; margin: 0; }
+.intel-switch legend {
+  float: left;
+  width: 100%;
+  box-sizing: border-box;
+  padding: .8rem 1rem .55rem;
+  color: #d6c8aa;
+  font-size: .875rem;
+  line-height: 1.45;
+}
+.intel-options { clear: both; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-block: 1px solid #384951; }
+.intel-option { position: relative; display: block; min-width: 0; cursor: pointer; }
+.intel-option + .intel-option { border-inline-start: 1px solid #384951; }
+.intel-option input {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+}
+.intel-option-face {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .65rem;
+  min-height: 3rem; box-sizing: border-box; padding: .65rem .9rem;
+  font-size: .94rem; line-height: 1.4; color: #bdc9ce;
+}
+.intel-clock { font-family: ui-monospace,monospace; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.intel-option:hover .intel-option-face { background: #233038; }
+.intel-option input:checked + .intel-option-face { color: #f1d39b; background: #243136; box-shadow: inset 0 -2px var(--intel-gold); }
+.intel-option input:focus-visible + .intel-option-face { outline: 2px solid #f1c878; outline-offset: -3px; }
+
+.intel-map { position: relative; isolation: isolate; overflow: hidden; background: #23352e; }
+.intel-map .intel-scene { display: block; width: 100%; height: auto; }
+.intel-map .intel-zones { position: absolute; inset: 0; width: 100%; height: 100%; display: none; }
+.intel-figure[data-moment="inferred"] .intel-zones { display: block; }
+.intel-map .intel-pin { position: absolute; width: 0; height: 0; }
+.intel-pin::before {
+  content: ''; position: absolute; z-index: 1; top: 0; left: 0;
+  box-sizing: border-box; width: 1rem; height: 1rem; transform: translate(-50%, -50%);
+  border: 2px solid white; border-radius: 50%; background: var(--intel-live);
+  box-shadow: 0 0 0 2px #5e221f, 0 0 0 6px #cf5c4c55;
+}
+.intel-figure:not([data-moment="visible"]) .intel-pin::before {
+  background: transparent; border: 3px solid var(--intel-last);
+  box-shadow: 0 0 0 2px #362b20, inset 0 0 0 1px #362b20;
+}
+.intel-tag {
+  position: absolute; display: flex; align-items: center; gap: .35rem; white-space: nowrap;
+  bottom: .7rem; left: 0; transform: translateX(-50%);
+  font-size: .875rem; font-weight: 600; line-height: 1.35;
+  padding: .28rem .48rem; color: #fff2ec; border: 1px solid #b77a6d; background: #1e1817ed;
+}
+.intel-tag strong { color: inherit; font: inherit; }
+.intel-tag .intel-clock { font-size: .85em; }
+.intel-figure:not([data-moment="visible"]) .intel-tag { border-color: #b5a384; color: #f2dcba; background: #272119ed; }
+.intel-figure[data-moment="visible"] .intel-label-last,
+.intel-figure:not([data-moment="visible"]) .intel-label-now { display: none; }
+
+.intel-keys { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.1rem; padding: .65rem 1rem; border-bottom: 1px solid #34444a; }
+.intel-keys span { display: inline-flex; gap: .45rem; align-items: center; color: #d4dedf; font-size: .875rem; line-height: 1.4; }
+.intel-keys i { display: inline-block; box-sizing: border-box; flex: none; }
+.intel-now-key, .intel-last-key { width: .72rem; height: .72rem; border-radius: 50%; }
+.intel-now-key { background: var(--intel-live); border: 1px solid white; }
+.intel-last-key { border: 2px solid var(--intel-last); }
+.intel-area-key {
+  width: 1.2rem; height: .75rem; border: 1px dashed var(--intel-area);
+  background: repeating-linear-gradient(135deg,transparent 0 3px,#9ec9c8 3px 4px);
+}
+.intel-figure figcaption { margin: 0; padding: .85rem 1rem 1rem; color: var(--intel-ink); font-size: 1rem; line-height: 1.7; }
+.book-body .intel-figure figcaption p { margin: 0; }
+.book-body .intel-figure .intel-source { margin-top: .65rem; font-size: .78rem; color: #a9b8bd; }
+.intel-source a { text-decoration: underline; text-underline-offset: .18em; }
+
+@media (max-width: 600px) {
+  .intel-option-face { padding: .55rem .65rem; flex-direction: column; gap: .12rem; }
+  .intel-keys { gap: .4rem .8rem; padding: .6rem .75rem; }
+  .intel-keys span { font-size: .81rem; }
+  .intel-tag { font-size: .8rem; }
+  .intel-figure figcaption { padding: .7rem .8rem; }
+}
+
+/* This fixed crop shows the approaches at both ends of the river in all three frames. */
+.intel-map { aspect-ratio: 907 / 540; }
+.intel-map-canvas { position: absolute; width: 100%; aspect-ratio: 907 / 711; top: -10%; left: 0; }
+.intel-map .intel-pin { left: 49%; top: 35%; }
+.intel-region-label {
+  display: none; position: absolute; transform: translate(-50%, -50%); white-space: nowrap;
+  padding: .15rem .45rem; background: #09292edb; border: 1px solid #a6cecb;
+  color: #e2f6f3; font-size: .85rem; line-height: 1.4; font-weight: 500;
+}
+.intel-figure[data-moment="inferred"] .intel-region-label { display: inline-block; }
+.intel-mid-direction { left: 26%; top: 30%; }
+.intel-bot-direction { left: 78%; top: 65%; }
+@media (max-width: 600px) {
+  .intel-region-label { font-size: .76rem; padding: .12rem .28rem; }
+  .intel-mid-direction { left: 19%; top: 31%; }
+}

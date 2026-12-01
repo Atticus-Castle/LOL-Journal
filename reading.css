@@ -1,0 +1,47 @@
+html:has(.book-layout) { scroll-padding-top: 0; }
+.book-cover {
+  padding: 2.4rem max(6%, calc((100% - 1140px) / 2)) 2.6rem;
+  background-image: linear-gradient(90deg, #08141df5 4%, #08141ddd 45%, #08141d77), var(--cover-art);
+  background-size: cover;
+  background-position: center, center 36%;
+  border-bottom: 1px solid var(--line);
+}
+.book-cover > .cover-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 .5rem;
+  color: #dfc492;
+  font-size: .875rem;
+}
+.cover-line button { font: inherit; padding: .35rem .85rem; background: #0b151ddd; }
+.book-cover h1 { margin: 0; font-size: clamp(1.85rem, 3vw, 2.85rem); letter-spacing: .035em; }
+.book-cover > p:not(.eyebrow) { font-size: 1rem; margin: .4rem 0 0; color: #c6d1d2; }
+.book-layout { padding-top: 2.7rem; }
+.book-body > .guide-topic:first-child { margin-top: 0 !important; }
+.book-body .guide-topic { scroll-margin-top: 1rem; }
+.book-toc details summary { font-size: .95rem; padding: .45rem .5rem; margin: 0; }
+.book-toc details summary span { color: #b6b9a9; }
+.section-links { display: grid; gap: .125rem; margin: .6rem 0; }
+.section-links a, .floating-links a { font-size: .9rem; padding: .55rem .7rem; border-inline-start: 2px solid transparent; line-height: 1.5; }
+.section-links a[aria-current], .floating-links a[aria-current] { color: #f0d697; background: #c7ab720e; border-inline-start-color: var(--gold); }
+.book-back-top[hidden] { display: none; }
+.floating-links { gap: .25rem .55rem; }
+.topic-heading h2:focus { outline: none; }
+@media (max-width: 800px) {
+  .book-cover { padding: .85rem 6% 1.15rem; }
+  .book-cover h1 { max-width: none; font-size: clamp(1.4rem, 5.5vw, 1.85rem); line-height: 1.45; }
+  .book-cover > p:not(.eyebrow) { font-size: .95rem; line-height: 1.5; }
+  .book-cover > .cover-line { margin-bottom: .35rem; }
+  .book-layout { padding: .8rem 5% 4rem; }
+  .book-toc { position: static; display: block; border: 1px solid var(--line); padding: 0; margin: 0 0 1.15rem; }
+  .book-toc details summary { padding: .65rem .85rem; line-height: 1.45; }
+  .section-links { padding: 0 .6rem; margin-top: 0; }
+  .book-body .topic-heading { flex-flow: row; gap: .8rem; padding-bottom: .6rem; align-items: center; }
+  .topic-heading h2 { font-size: clamp(1.25rem, 4.9vw, 1.6rem); line-height: 1.5; }
+  .topic-heading button { flex: none; margin: 0; font-size: .78rem; padding: .35rem .5rem; }
+  .floating-links { gap: .25rem; }
+  .floating-links a { font-size: .875rem; padding: .42rem .55rem; }
+}
+.book-body .topic-heading h2 { text-wrap: balance; }
