@@ -7,7 +7,15 @@ const guideGroups=[
 {chapter:'all',id:'win',ids:['win'],title:'胜利条件：为什么蓝方想抱团、红方想带线？',art:'lux-official.jpg',scene:'你是蓝方辅助。中路两边各有四人，你和打野手里都有控制，射手就在身后。再看上路，红方上单正带兵逼近蓝方上路外塔。你家上单守得住塔，走出去单挑却吃亏。蓝方队友点了集合，红方上单继续推线。两边都看见了同一波兵，各自在等什么？',reason:'蓝方想让前排和射手打到同一个人，打退守军后把兵送到中塔；红方想让上路的单挑优势逼来第二名防守者，给中路换出时间。上路最后露头的位置、中线能不能清掉，都会改变这轮抱团或带线的收益。',example:'蓝上清完兵，红上离开视野时，蓝方中路收住脚步，先照看射手侧面。换回起始局面，若红方关键清线技能已经用过，蓝方可以护兵进中塔，红上需要重新比较边线进度和回援时间。',mistake:'只数中路双方各有几人，容易漏看谁够得着目标，以及队友能把中线守到什么时候。',checks:['如果中路现在接战，谁先控，谁能跟上伤害，谁守住射手的侧面？','带线的人接下来能碰到塔吗？中路四人能把塔和兵线守到那一刻吗？','哪一个人消失、哪一个技能交掉，就该报信，让队友退一步或回来接线？']},
 {chapter:'top',id:'solo',ids:['lead'],title:'单杀之后，为什么不一定要继续拆塔？',art:'fiora-official.jpg',scene:'你是蓝方上单，刚在红方上路外塔前完成单杀。最后一次追击用掉了位移，你只剩一小截血，身上的钱刚好够买计划中的装备。蓝方小兵还在塔外打红方小兵。击杀前，你在中路靠上河道的一侧见过敌方打野，之后就没再看到他。现在该往塔前再走一步吗？',reason:'先看蓝兵有没有进塔，再估计自己还要在线上停多久。把血量、用来撤退的位移和敌方打野最后露头的位置放在一起看，才能判断是收掉剩下的兵、直接回城，还是跟兵短暂点塔。',example:'兵已进塔、敌方打野在下路露头时，残血上单仍然需要安全的回城时间。如果赢下同一次交手时还留有血量和位移，才重新考虑磨塔。',mistake:'为了多点一下塔错过回城，对手可能先补过装备赶回来，把下一波兵推到你的塔下。',checks:['我走开之后，这波兵会进塔，还是会被红兵拦在塔外？','有人从侧面出现，我的血量够撑到退路吗？用来撤的技能还在吗？','敌方打野现在在哪里能看见？如果只有最后露头的位置，我还能在塔前站多久？']},
 {chapter:'top',id:'split',ids:['split'],title:'单带还是集合：小龙团前，这波上路线还能带多久？',art:'camille-official.jpg',scene:'这条小龙你们想争。你在蓝方上路，正跟着一波蓝兵靠近红方上路外塔。四名队友在小龙坑外的己方一侧，对手还没开龙。他们能看见河口，也能沿身后的路退回来。你的传送可用，队友身后有一枚你此刻能选中的友方守卫，落点周围也安全。这时队友点了集合，你还来得及送完这波兵吗？',reason:'上路兵快到塔，对手才需要在守塔与争龙间做取舍。再看传送落点和队友退路，比较你到场需要的时间与队友还能等多久。',example:'上路兵还在己方半区时，先走往往能陪队友进河。兵已到塔也要看传送和河口。传送冷却就把步行路程算进去；队友的退路正在收窄，就要提前结束单带，判断现在落地能否接应。',mistake:'盯着龙的倒计时会漏掉更早发生的碰撞。队友发集合信号后，说明自己会从哪里来，和他们约定什么时候后撤。',checks:['我再留一波，红方能在兵碰塔前先打完小龙吗？','我从哪里走，或者传到哪里？落地后还要走多远才够得着队友？','河口谁还能退，谁会先被留住？出现什么信号，我就立刻离线？']},
-{chapter:'jungle',id:'farm',ids:['farm','help'],title:'刷野、抓人与帮劣势：规划一条有退路的路线',art:'jarvaniv-official.jpg',scene:'你正在刷向上半区，下路发来求助信号。对手压线很深，但你走过去需要时间。等你到达时，兵线、双方血量和对手位置都可能已经改变。',reason:'抓人机会应放进整条路线里衡量。顺路、队友状态允许、对手有可利用的暴露，这些条件共同支持行动。反过来，单纯看到敌人压线就绕过整片地图，可能错过原本稳定的资源，还把自己暴露给敌方打野。信号是观察的起点，不是必须执行的命令。',example:'如果劣势队友只是在大波兵进塔时无法离开，你可以帮助守住入口或等待反蹲；如果兵线被卡在远处，可以在确认安全后帮助处理，创造回城机会。若双方状态差距大到即使二打一也不可靠，就不应把帮忙自动理解为强行击杀。改变兵线和保护撤退，本身也是帮助。',mistake:'到场后不要因为已经花了时间就一直蹲着。对手后退、关键技能未命中或敌方支援靠近，都可能让窗口结束。提前给行动设一个退出条件，转向附近可用资源或回城。逆风时尤其要避免一次失败抓人接着一次冒险入侵，连续扩大损失。',checks:['机会是否仍会存在于我赶到的时候？','队友实际能做什么，不能做什么？','机会关闭后，我的下一步是什么？']},
+{
+ chapter:'jungle', id:'farm', ids:['farm','help'], art:'jarvaniv-official.jpg',
+ title:'刷野还是抓人：到了三狼旁，这波上路要去吗？',
+ scene:'你是蓝方打野，刚刷到上半区，站在己方三狼旁。三狼和魔沼蛙都在，你原打算先刷狼，再刷蛙。还没动手，上单就点了请求协助。红方上单跟着几只红兵越过了上河口，离自己的外塔有一段路。你要现在转上，还是先打眼前这组野？',
+ reason:'从三狼切镜头到上路，看交兵点与红方外塔的距离，再看己方上单能否及时跟进。把自己赶到河口的时机和对手清完兵、开始后退的时机放在一起比较。',
+ example:'蓝上状态好、控制技能可用，河口近路能走，就有机会现在转上。若近路刚被插眼，绕过去时这波兵可能早已清完；先收三狼，收完再看上路和魔沼蛙。',
+ mistake:'为了已经走过的一段路继续蹲草，会让三狼和蛙再等一轮。队友跟不上、对手已经退开时，及时取消信号，回到能安全收掉的营地。',
+ checks:['我从三狼走到上路时，红上还离塔多远？','我出手的那一刻，蓝上能碰到谁，手里还有什么技能？','这条路要推迟三狼和魔沼蛙多久？什么变化一发生，我就回头？']
+},
 {chapter:'mid',id:'clear',ids:['clear','missing'],title:'线权与游走：清完一波兵，如何使用行动窗口',art:'orianna-official.jpg',scene:'你清完中路兵线，河道暂时无人。你知道应该影响地图，却不确定是支援、做视野还是回城。下一次对手先消失，你又担心不跟过去就会让队友吃亏。',reason:'线权的价值是选择空间，不是强制游走。窗口内能完成的事情取决于剩余状态、移动距离和下一波兵。可以先向一侧靠近观察，但无需为了“做事”深入黑暗区域。回城兑现装备、与打野一起确保入口安全，也都是使用主动权的方式。',example:'对手先消失时，先向可能受影响的队友发信号，再判断路线。如果沿着同一条没有视野的小路追赶，可能被对手反蹲。己方兵线还在塔下时，先处理兵线、通过安全路线回应，通常比直接追踪更可控。若队友附近已经有明确交战且你能及时安全到达，支援价值又会提高。',mistake:'“对手消失就必须跟”忽略了到达顺序和英雄状态。也不要把推线惩罚说成必定等价：对手如果能立刻造成更大威胁，你需要重新组织支援。判断应持续更新，而不是决定一次之后直到行动结束都不再看小地图。',checks:['这个窗口够我完成什么，并安全回线？','对方消失的方向是看见的，还是猜测的？','我到达之后能提供有效人数或技能吗？']},
 {chapter:'mid',id:'rotation',ids:['midlane','tower'],title:'中下路转线：外塔掉了，谁该去哪里接兵',art:'sivir-official.jpg',scene:'下路外塔被推掉后，双人组来到中路，中单也留在中路，三个人一起处理同一波兵。边路的兵线却持续进入己方区域，团队看起来抱团了，实际资源利用变差。',reason:'分线要解决两个问题：让更多兵线被安全接住，让需要协同的人靠近彼此。中路便于连接地图，但并不意味着所有人都应该长期站中。边线更长、更容易遇到侧面威胁，需要结合自保能力、敌方位置和支援条件安排，而不是只按开局分路分配。',example:'下路双人组转到中路后，中单可以评估是否去较安全的一侧接线。若敌方能快速抓边、自身缺少退出手段，就不要为了“分线正确”独自走过远。接近处兵线后退回可连接队友的位置也有价值。下一次目标靠近哪一侧，还会改变谁适合去更远的线路。',mistake:'转线不是外塔一掉就全员换位置的仪式。先沟通谁接哪波、谁需要回城，再移动，避免留下一个无人处理的空档。已经把线推到安全边界，就可以暂时从视野中消失给对手压力，不必每次都继续走到下一座塔前。',checks:['哪些线路现在没人接，谁能安全处理？','需要保护的输出能否靠近队友？','下一次目标前，谁必须提前离开边线？']},
 {chapter:'bot',id:'cs',ids:['cs'],title:'双人对线：一只兵值不值得用血量去换',art:'nami-official.jpg',scene:'炮车即将残血，对面辅助向前走，你的搭档却刚后撤。你可以向前补到它，但接下来可能必须用技能或大量血量脱身。只盯着这一次补刀，就看不见后续的代价。',reason:'下路的距离是两个人共同决定的。你能接近敌人，不代表搭档也能跟上；搭档有控制，不代表你现在有技能或空间输出。每次向前之前，看双方站位能否形成配合。对方一人使用了关键技能，也要考虑另一个人的威胁，不能把局部技能窗口当成整个组合都失去反击能力。',example:'当己方搭档在附近、有可用技能且兵线允许，可以尝试在对手补刀时换血；当搭档离线、对手两人同步前压时，让出一只危险小兵可能保住下一整波的接近权。如果连续掉血迫使你在坏兵线上回城，损失通常不止刚才那次补刀。',mistake:'保守并不等于一直站在经验区外。先明确真正威胁来自哪个技能、哪个角度，站到能避开威胁但仍能获取资源的位置。对手把技能交空或两人脱节时，再重新争取空间。让步是对条件的回应，而不是永远放弃对线。',checks:['我前压时，搭档能同时参与吗？','补这只兵可能损失多少后续接线能力？','对方哪个威胁消失后，我可以重新向前？']},
@@ -54,6 +62,9 @@ function topicHTML(g) {
   if (g.id === 'win') {
     return `<section class="guide-topic" id="win">${heading}${renderWinStudy(g.scene, g.checks)}</section>`;
   }
+  if (g.id === 'farm') {
+    return `<section class="guide-topic" id="farm">${heading}${renderFarmStudy(g.scene, g.checks)}</section>`;
+  }
   if (g.id === 'top-recall') {
     return `<section class="guide-topic" id="top-recall">${heading}${renderTopRecallStudy(g.scene, g.checks)}</section>`;
   }
@@ -63,7 +74,7 @@ function topicHTML(g) {
   if (g.id === 'split') {
     return `<section class="guide-topic" id="split">${heading}${renderSplitStudy(g.scene, g.checks)}</section>`;
   }
-  return `<section class="guide-topic" id="${g.id}">${heading}<div class="scenario"><span>具体局面 · 教学情境</span><p>${g.scene}</p></div><h3>先建立判断：为什么这样考虑</h3><p>${g.reason}</p>${g.ids.map(old=>{const a=originalArticles.find(a=>a.id===old);return details[old]?`<div class="merged-note"><h3>${a.title}</h3>${details[old].map((p,i)=>`<p><strong>${a.sections[i]}。</strong>${p}</p>`).join('')}</div>`:''}).join('')}<h3>条件变了，选择如何变化</h3><p>${g.example}</p>${['farm','vision','rotation'].includes(g.id)?`<figure class="book-art"><img src="assets/${g.art}" alt="Riot Games 官方专题美术" loading="lazy"><figcaption>官方美术 · 氛围配图，不表示案例中敌人的位置</figcaption></figure>`:''}<h3>常见误区与复盘方法</h3><p>${g.mistake}</p><div class="takeaway"><p class="eyebrow">下次遇到，先检查</p><ul>${g.checks.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>`}
+  return `<section class="guide-topic" id="${g.id}">${heading}<div class="scenario"><span>具体局面 · 教学情境</span><p>${g.scene}</p></div><h3>先建立判断：为什么这样考虑</h3><p>${g.reason}</p>${g.ids.map(old=>{const a=originalArticles.find(a=>a.id===old);return details[old]?`<div class="merged-note"><h3>${a.title}</h3>${details[old].map((p,i)=>`<p><strong>${a.sections[i]}。</strong>${p}</p>`).join('')}</div>`:''}).join('')}<h3>条件变了，选择如何变化</h3><p>${g.example}</p>${['vision','rotation'].includes(g.id)?`<figure class="book-art"><img src="assets/${g.art}" alt="Riot Games 官方专题美术" loading="lazy"><figcaption>官方美术 · 氛围配图，不表示案例中敌人的位置</figcaption></figure>`:''}<h3>常见误区与复盘方法</h3><p>${g.mistake}</p><div class="takeaway"><p class="eyebrow">下次遇到，先检查</p><ul>${g.checks.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>`}
 function bookToc(doc) {
   return doc.groups.map(group => `
     <a href="${docLink(doc.id, group.id)}" data-jump="${group.id}">${group.title.split('：')[0]}</a>
@@ -78,7 +89,8 @@ function handbook(doc) {
   const contents = bookToc(doc);
   const versionNote = {
     all: '兵线与回城、信息与风险、地图资源交换、胜利条件图文更新于 2026-12-02',
-    top: '上路兵线与回城、单杀之后的拆塔判断、单带还是集合图文更新于 2026-12-02'
+    top: '上路兵线与回城、单杀之后的拆塔判断、单带还是集合图文更新于 2026-12-02',
+    jungle: '刷野还是抓人图文更新于 2026-12-02，目标取舍与资源交换整理于 2026-11-12'
   }[doc.id] || '内容整理于 2026-11-12';
   const positionLabel = isGeneral ? '选择位置' : '切换位置';
   return `
@@ -176,6 +188,7 @@ function renderReading(id = 'all', section = '') {
       bindExchangeFigure();
       bindWinFigure();
     }
+    if (doc.id === 'jungle') bindFarmFigure();
     if (doc.id === 'top') {
       bindTopRecallFigure();
       bindSoloFigure();
