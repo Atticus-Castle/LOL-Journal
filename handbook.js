@@ -25,6 +25,9 @@ const laneVariants=[
  {source:'rotation',id:'bot-rotation',chapter:'bot',ids:['tower'],title:'推掉一塔后的转线：把发育与地图目标接起来'}
 ];
 for(const v of laneVariants){const original=guideGroups.find(g=>g.id===v.source);guideGroups.push({...original,...v});original.ids=original.ids.filter(id=>!v.ids.includes(id));for(const old of v.ids)guideAlias[old]=v.id}
+const exchangeStudy = guideGroups.find(group => group.id === 'exchange');
+exchangeStudy.title = '地图资源交换：小龙争不了，另一边能换什么？';
+exchangeStudy.scene = '你在蓝方。己方下路双人组刚刚回城，河道眼看见敌方打野正和下路双人组打小龙。己方中单正在接线，上单刚把一波兵送到敌方上路外塔，打野还在己方上半野区。敌方上单露在塔下，中单露在中路。如果你来给队友发下一条信号，会点在哪里？';
 const docOrder={all:['wave','info','exchange','win'],top:['top-recall','solo','split'],jungle:['farm','jungle-exchange'],mid:['clear','rotation'],bot:['cs','bot-rotation','fight'],support:['roam','vision','engage']};
 const readingDocs=chapterInfo.map(([id,name,desc,art])=>({id,role:id,title:id==='all'?'通用思路：从兵线到胜利条件':name+'通用思路：'+({top:'对线、优势与边路',jungle:'路线、支援与资源',mid:'线权、游走与转线',bot:'配合、发育与输出',support:'游走、视野与保护'})[id],desc,art,groups:docOrder[id].map(key=>guideGroups.find(g=>g.id===key))}));
 function docLink(id,section=''){return (id==='all'?'#/guide/all':'#/role/'+id)+(section?'/'+section:'')}
@@ -37,7 +40,10 @@ function topicHTML(g) {
   if (g.id === 'info') {
     return `<section class="guide-topic" id="info">${heading}${renderInfoStudy()}</section>`;
   }
-  return `<section class="guide-topic" id="${g.id}">${heading}<div class="scenario"><span>具体局面 · 教学情境</span><p>${g.scene}</p></div><h3>先建立判断：为什么这样考虑</h3><p>${g.reason}</p>${g.ids.map(old=>{const a=originalArticles.find(a=>a.id===old);return details[old]?`<div class="merged-note"><h3>${a.title}</h3>${details[old].map((p,i)=>`<p><strong>${a.sections[i]}。</strong>${p}</p>`).join('')}</div>`:''}).join('')}${g.id==='solo'?`<div class="comparison"><figure>${diagram(false)}<figcaption>塔外：仍需评估能否安全送线。</figcaption></figure><figure>${diagram(true)}<figcaption>进塔：争取离开窗口，再检查状态与信息。</figcaption></figure></div>`:''}<h3>条件变了，选择如何变化</h3><p>${g.example}</p>${['exchange','farm','vision','rotation'].includes(g.id)?`<figure class="book-art"><img src="assets/${g.art}" alt="Riot Games 官方专题美术" loading="lazy"><figcaption>官方美术 · 氛围配图，不表示案例中敌人的位置</figcaption></figure>`:''}<h3>常见误区与复盘方法</h3><p>${g.mistake}</p><div class="takeaway"><p class="eyebrow">下次遇到，先检查</p><ul>${g.checks.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>`}
+  if (g.id === 'exchange') {
+    return `<section class="guide-topic" id="exchange">${heading}${renderExchangeStudy(g.scene)}</section>`;
+  }
+  return `<section class="guide-topic" id="${g.id}">${heading}<div class="scenario"><span>具体局面 · 教学情境</span><p>${g.scene}</p></div><h3>先建立判断：为什么这样考虑</h3><p>${g.reason}</p>${g.ids.map(old=>{const a=originalArticles.find(a=>a.id===old);return details[old]?`<div class="merged-note"><h3>${a.title}</h3>${details[old].map((p,i)=>`<p><strong>${a.sections[i]}。</strong>${p}</p>`).join('')}</div>`:''}).join('')}${g.id==='solo'?`<div class="comparison"><figure>${diagram(false)}<figcaption>塔外：仍需评估能否安全送线。</figcaption></figure><figure>${diagram(true)}<figcaption>进塔：争取离开窗口，再检查状态与信息。</figcaption></figure></div>`:''}<h3>条件变了，选择如何变化</h3><p>${g.example}</p>${['farm','vision','rotation'].includes(g.id)?`<figure class="book-art"><img src="assets/${g.art}" alt="Riot Games 官方专题美术" loading="lazy"><figcaption>官方美术 · 氛围配图，不表示案例中敌人的位置</figcaption></figure>`:''}<h3>常见误区与复盘方法</h3><p>${g.mistake}</p><div class="takeaway"><p class="eyebrow">下次遇到，先检查</p><ul>${g.checks.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>`}
 function bookToc(doc) {
   return doc.groups.map(group => `
     <a href="${docLink(doc.id, group.id)}" data-jump="${group.id}">${group.title.split('：')[0]}</a>
@@ -70,7 +76,7 @@ function handbook(doc) {
         <section class="sources"><h2>继续阅读</h2>
           ${isGeneral ? '<button data-choose-role>选择你的位置</button>' : `<p><a href="${docLink('all')}">读通用思路</a></p><button data-choose-role>阅读其他位置</button>`}
           <p class="source-note">基础规则参考 <a href="https://www.leagueoflegends.com/en-us/how-to-play/">Riot 官方入门说明</a>。<a href="assets/credits.html">美术来源与署名</a></p>
-          <p class="version-note">适用于召唤师峡谷常规对局 · ${isGeneral ? '兵线与回城、信息与风险图文更新于 2026-12-02' : '内容整理于 2026-11-12'} · 最后专业审核尚未完成。</p>
+          <p class="version-note">适用于召唤师峡谷常规对局 · ${isGeneral ? '兵线与回城、信息与风险、地图资源交换图文更新于 2026-12-02' : '内容整理于 2026-11-12'} · 最后专业审核尚未完成。</p>
           <details class="correction"><summary>记录内容纠错意见</summary><p>请写明小标题、问题与建议依据。记录将下载到本机。</p><textarea id="book-feedback" aria-label="内容纠错意见"></textarea><button id="book-download">下载纠错记录</button></details>
         </section>
       </article>
@@ -141,7 +147,10 @@ function renderReading(id = 'all', section = '') {
   const doc = readingDocs.find(item => item.id === id) || readingDocs[0];
   if (document.querySelector('.book-layout')?.dataset.document !== doc.id) {
     app.innerHTML = handbook(doc);
-    if (doc.id === 'all') bindInfoFigure();
+    if (doc.id === 'all') {
+      bindInfoFigure();
+      bindExchangeFigure();
+    }
     readingSection = '';
   }
   document.title = `${doc.title} · 峡谷思路志`;
