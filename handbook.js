@@ -20,7 +20,15 @@ const guideAlias=Object.fromEntries(guideGroups.flatMap(g=>[g.id,...g.ids,...(g.
 const chapterInfo=[['all','通用基础','先读懂地图如何运转，再思考自己的位置。','rift-official.jpg'],['top','上单','兵线是起点，优势最终要兑现到整张地图。','fiora-official.jpg'],['jungle','打野','把机会放进路线，把收益和代价放在一起。','jarvaniv-official.jpg'],['mid','中单','利用短暂的主动权，连接两侧战场。','orianna-official.jpg'],['bot','下路','在双人配合中获取资源，在团战中保持输出。','vayne-official.jpg'],['support','辅助','让队友安全行动，让信息改变下一步。','janna-official.jpg']];
 // Keep position-specific examples within their own long-form guide.
 const laneVariants=[
- {source:'wave',id:'top-recall',chapter:'top',ids:['recall'],title:'上路兵线与回城：为下一轮对线留好窗口'},
+ {
+   source:'wave', id:'top-recall', chapter:'top', ids:['recall'],
+   title:'上路兵线与回城：这波可以直接回，还是值得再留一波？',
+   scene:'你在蓝方上路，双方外塔都还在。刚换完一轮血，钱够买计划里的装备，状态还能再处理一波兵。先假设买完要从泉水走回上路。把镜头留在兵线上：你不再出手的话，下一波兵会在谁的塔前碰头？',
+   reason:'先看两边还活着的小兵和下一波援兵，再看对手能否在红方塔外把蓝兵留下。把步行或传送回到交兵点的时间算进去，就能估计直接回城会错过什么。',
+   example:'红兵慢慢推向蓝方，步行也可能接住下一波。蓝兵被拦在红塔外时，安全多留一波有机会解线；对手走远、蓝兵能自行进塔时，又可以提早回城。',
+   mistake:'传送能缩短从泉水到上塔的时间。落地后走不进兵线，照样可能被对手控在经验区外。',
+   checks:['我一停手，哪边的小兵会活下来？下一波援兵会在塔内还是塔外接上？','对手现在能不能把蓝兵留在红塔前？我有状态、有视野把整波送进去吗？','走回来能接到哪些兵？传到上塔再走到交兵点，来得及改变什么？']
+ },
  {source:'exchange',id:'jungle-exchange',chapter:'jungle',ids:['trade'],title:'目标取舍与资源交换：争不了这一边，另一边做什么'},
  {source:'rotation',id:'bot-rotation',chapter:'bot',ids:['tower'],title:'推掉一塔后的转线：把发育与地图目标接起来'}
 ];
@@ -46,6 +54,9 @@ function topicHTML(g) {
   if (g.id === 'win') {
     return `<section class="guide-topic" id="win">${heading}${renderWinStudy(g.scene, g.checks)}</section>`;
   }
+  if (g.id === 'top-recall') {
+    return `<section class="guide-topic" id="top-recall">${heading}${renderTopRecallStudy(g.scene, g.checks)}</section>`;
+  }
   if (g.id === 'solo') {
     return `<section class="guide-topic" id="solo">${heading}${renderSoloStudy(g.scene, g.checks)}</section>`;
   }
@@ -67,7 +78,7 @@ function handbook(doc) {
   const contents = bookToc(doc);
   const versionNote = {
     all: '兵线与回城、信息与风险、地图资源交换、胜利条件图文更新于 2026-12-02',
-    top: '单杀之后的拆塔判断、单带还是集合图文更新于 2026-12-02，上路兵线与回城整理于 2026-11-12'
+    top: '上路兵线与回城、单杀之后的拆塔判断、单带还是集合图文更新于 2026-12-02'
   }[doc.id] || '内容整理于 2026-11-12';
   const positionLabel = isGeneral ? '选择位置' : '切换位置';
   return `
@@ -166,6 +177,7 @@ function renderReading(id = 'all', section = '') {
       bindWinFigure();
     }
     if (doc.id === 'top') {
+      bindTopRecallFigure();
       bindSoloFigure();
       bindSplitFigure();
     }
