@@ -1,0 +1,47 @@
+.solo-figure .intel-options { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.solo-figure .intel-option-face { align-items: center; justify-content: center; height: 100%; text-align: center; }
+.solo-board {
+  display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  grid-template-areas: "lane scout" "status status"; background: #101c22; gap: 1px;
+}
+.solo-lane, .solo-scout { position: relative; isolation: isolate; overflow: hidden; }
+.solo-lane { grid-area: lane; aspect-ratio: 450 / 234; align-self: center; }
+.solo-lane > img {
+  position: absolute; width: 426.6667%; max-width: none; height: auto;
+  left: -51.1111%; top: -23.5043%; opacity: .82;
+}
+.solo-diagram { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.solo-leader { fill: none; stroke: #b6eaf0; stroke-width: 1.8; }
+.solo-tower-line { stroke: #ffc6aa; }
+.solo-svg-tag rect { fill: #102029; fill-opacity: .93; }
+.solo-svg-tag text { font: 600 18px system-ui,sans-serif; fill: #ecf3ed; }
+.solo-scout { grid-area: scout; aspect-ratio: 1920 / 1506; align-self: center; }
+.solo-scout img { width: 100%; height: auto; display: block; filter: brightness(.82); }
+.solo-crop { position: absolute; left: 11.98%; top: 3.65%; width: 23.44%; height: 15.54%; box-sizing: border-box; border: 1px solid #b7e4e2; }
+.solo-scout-pin {
+  position: absolute; width: .85rem; height: .85rem; box-sizing: border-box; border: 2px solid #ffe1ac;
+  border-radius: 50%; box-shadow: 0 0 0 2px #17262b; transform: translate(-50%,-50%);
+}
+.solo-last { left: 45.8%; top: 45%; background: #17262b55; }
+.solo-now { left: 83.5%; top: 85.8%; background: #ff9484; border-color: #ffdfc4; }
+.solo-readout {
+  grid-area: status; display: flex; flex-wrap: wrap; gap: .6rem 2.4rem; align-items: start;
+  margin: 0; padding: .75rem 1rem; border-block: 1px solid #34474e;
+}
+.solo-readout dt { color: #b4c5c8; font-size: .8rem; line-height: 1.45; }
+.solo-readout dd { display: flex; align-items: center; gap: .45rem; margin: .15rem 0 0; color: #e4ece8; font-size: .95rem; line-height: 1.5; }
+.solo-health { width: 1.15rem; height: .45rem; border: 1px solid #92a2a7; background: linear-gradient(to right, #f49e83 22%, #23303a 22%); }
+.solo-healthy { background: linear-gradient(to right, #86d9bf 78%, #23303a 78%); }
+.solo-signal { width: .7rem; height: .7rem; border: 2px solid #ffe1ac; box-sizing: border-box; border-radius: 50%; flex-shrink: 0; }
+.solo-visible { background: #ff9484; border-color: #ffdfc4; }
+@media (max-width: 600px) {
+  .solo-figure .intel-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .solo-figure .intel-option:nth-child(3) { border-inline-start: 0; }
+  .solo-figure .intel-option:nth-child(n+3) { border-top: 1px solid #384951; }
+  .solo-figure .intel-option-face { min-height: 2.65rem; }
+  .solo-board { grid-template-columns: minmax(0, 1fr) minmax(0, 1.03fr); grid-template-areas: "lane lane" "scout status"; }
+  .solo-scout { align-self: center; }
+  .solo-readout { display: grid; gap: .6rem; align-content: center; align-self: stretch; padding: .55rem .45rem; border: none; }
+  .solo-readout dt { font-size: .75rem; }
+  .solo-readout dd { font-size: .8rem; gap: .3rem; }
+}

@@ -5,7 +5,7 @@ const guideGroups=[
 {chapter:'all',id:'info',ids:['info'],title:'信息与风险：打野消失后，还能进河道吗？',art:'kindred-official.jpg',scene:'你正准备进河道。08:12，友方视野里出现了敌方打野；之后他消失在视野外。对着同一处地形，看清当前位置、最后露头的位置和只能推测的范围。',reason:'把信息分为三层：当前看见的位置、最后看见的位置、根据路线推测的可能范围。第一层能直接支持行动，后两层需要保留余量。推测不是没有价值，它可以帮助排优先级；问题在于把一种可能路线当作唯一事实。随着时间过去，敌人的可达范围越来越大，旧信息应逐渐降低权重。',example:'你想进入河道插眼，线上敌人突然消失，而队友还在塔下清兵。即便眼位就在几步之外，也可能没有人能接应。可以先等队友处理完兵线，从有信息的一侧一起进入。如果对方打野此时在另一边重新露面，风险结构发生变化，原先暂缓的行动就可以重新评估。',mistake:'复盘时不要用后来揭晓的位置责怪当时每一次谨慎。应问：当时能看到哪些证据？选择是否给错误推测留了退路？合理决策也可能遇上坏结果，信息不足却幸运逃走也不代表判断正确。',checks:['哪些是当前可见事实，哪些只是推测？','这条旧信息还限制得住敌人的位置吗？','如果猜错，撤退路线和队友接应在哪里？']},
 {chapter:'all',id:'exchange',ids:['exchange','trade'],title:'资源交换：争不了这一边，下一步做什么',art:'dragon-infernal-official.jpg',scene:'己方两名队友刚回城，敌方多人已经进入河道。你看见中立目标即将被击杀，很容易选择往那里赶，却忽略了到场以后依然人数不足。',reason:'决定是否争夺，要一起看人数、状态、关键技能、进入路线和兵线。地图目标的价值很高，也不代表任何时刻都值得接战。若赶到时目标已经结束，迟到进入黑暗区域还会把单次损失变成连续阵亡。应先区分“还能组织争夺”和“只能接受损失”两种状态。',example:'确认对手多人集中在下半区后，上侧若有安全兵线或可推进的防御塔，可以取得明确收益；如果上侧同样没有安全信息，就优先清兵、保护入口并等待队友回场。交换不是必须偷到另一座塔，它也可能是保住发育和下一轮的完整阵容。不要把敌人短暂露面误解为整片野区都安全。',mistake:'另一边的资源不是自动属于你。开始交换时就要想好退出时间：对手完成目标后会往哪里走？自己再多停一会儿，会不会被包夹？如果这次目标直接威胁基地安全，守家或阻止推进可能比远端收益更紧迫。',checks:['我们能否按时、完整地进入争夺？','另一侧有哪些能确定拿走的收益？','对手结束行动后，我从哪里退出？']},
 {chapter:'all',id:'win',ids:['win'],title:'胜利条件：为什么蓝方想抱团、红方想带线？',art:'lux-official.jpg',scene:'你是蓝方辅助。中路两边各有四人，你和打野手里都有控制，射手就在身后。再看上路，红方上单正带兵逼近蓝方上路外塔。你家上单守得住塔，走出去单挑却吃亏。蓝方队友点了集合，红方上单继续推线。两边都看见了同一波兵，各自在等什么？',reason:'蓝方想让前排和射手打到同一个人，打退守军后把兵送到中塔；红方想让上路的单挑优势逼来第二名防守者，给中路换出时间。上路最后露头的位置、中线能不能清掉，都会改变这轮抱团或带线的收益。',example:'蓝上清完兵，红上离开视野时，蓝方中路收住脚步，先照看射手侧面。换回起始局面，若红方关键清线技能已经用过，蓝方可以护兵进中塔，红上需要重新比较边线进度和回援时间。',mistake:'只数中路双方各有几人，容易漏看谁够得着目标，以及队友能把中线守到什么时候。',checks:['如果中路现在接战，谁先控，谁能跟上伤害，谁守住射手的侧面？','带线的人接下来能碰到塔吗？中路四人能把塔和兵线守到那一刻吗？','哪一个人消失、哪一个技能交掉，就该报信，让队友退一步或回来接线？']},
-{chapter:'top',id:'solo',ids:['lead'],title:'单杀与优势兑现：赢下对线之后，怎样继续赢',art:'fiora-official.jpg',scene:'你刚完成单杀，血量偏低，防御塔就在眼前。继续拆塔看起来是扩大优势，回城则像放弃收益。但击杀只说明你赢了刚才那次交战，下一步要重新计算状态与信息。',reason:'先看兵线是否完整进塔。已经进塔时，对方需要花时间处理，你可以利用这个窗口回城；尚未进塔时，要评估是否有能力把兵送进去。再看敌方打野和中单是否可见、关键技能是否可用。领先金币尚未购买成装备时，也不能假定自己能应对下一场战斗。',example:'局面 A：兵线进塔，自己状态差，中野位置未知，金币足以完成计划购买。回城把收益带走通常更稳健。局面 B：自己状态良好，敌方援军在远端露面，己方兵线仍能支撑推进，且离开路线清楚。此时可以评估进一步消耗防御塔，而不是把“单杀后回城”当成绝对答案。',mistake:'赢了对线以后，最常见的浪费是一直寻找第二次单杀。对手如果不再给机会，优势仍能通过压制兵线、吸引防守、提前移动来兑现。队友正在回城时，独自深入并不能形成有效牵制；双方同时行动，压力才更容易被利用。',checks:['兵线处理完成了吗，能安全继续停留吗？','目前优势是可用装备，还是未兑现的金币？','我的压力能让队友具体获得什么？']},
+{chapter:'top',id:'solo',ids:['lead'],title:'单杀之后，为什么不一定要继续拆塔？',art:'fiora-official.jpg',scene:'你是蓝方上单，刚在红方上路外塔前完成单杀。最后一次追击用掉了位移，你只剩一小截血，身上的钱刚好够买计划中的装备。蓝方小兵还在塔外打红方小兵。击杀前，你在中路靠上河道的一侧见过敌方打野，之后就没再看到他。现在该往塔前再走一步吗？',reason:'先看蓝兵有没有进塔，再估计自己还要在线上停多久。把血量、用来撤退的位移和敌方打野最后露头的位置放在一起看，才能判断是收掉剩下的兵、直接回城，还是跟兵短暂点塔。',example:'兵已进塔、敌方打野在下路露头时，残血上单仍然需要安全的回城时间。如果赢下同一次交手时还留有血量和位移，才重新考虑磨塔。',mistake:'为了多点一下塔错过回城，对手可能先补过装备赶回来，把下一波兵推到你的塔下。',checks:['我走开之后，这波兵会进塔，还是会被红兵拦在塔外？','有人从侧面出现，我的血量够撑到退路吗？用来撤的技能还在吗？','敌方打野现在在哪里能看见？如果只有最后露头的位置，我还能在塔前站多久？']},
 {chapter:'top',id:'split',ids:['split'],title:'单带与集合：让边线压力和队友同步',art:'camille-official.jpg',scene:'你在边路能打赢防守者，队友却不断在另一边接团。你觉得他们不该打，他们觉得你一直不来。矛盾往往出在两侧行动的时间没有对齐。',reason:'有效单带需要同时满足三件事：你能够安全制造压力，队友能够在少人的时候等待或牵制，边线收益能在对方完成团队行动之前落地。只满足“我能单挑”还不够。对面可以不理会你，利用人数差先拿到更重要的收益。',example:'队友刚回城、尚未走到地图上时，你把线带得过深，敌方可以集中抓你而不承担另一侧代价。更合理的是先接近处兵线，等队友也开始施压，再向前推进。如果队友已经被逼进无法撤退的位置，则要重新比较支援与继续带线的收益，不能只坚持最初计划。',mistake:'不要把看到两个人来抓等同于单带成功。需要看你是否及时撤退，以及队友有没有时间行动。如果你阵亡后对手仍能赶回去守住资源，这次牵制就没有实现原本的目的。沟通应具体到“等我推到这里再动”，而不是只说“别死”。',checks:['队友现在能等待吗，还是已经被迫接战？','敌方消失的人能从哪里接近我？','我需要提前多久结束带线才能参与目标？']},
 {chapter:'jungle',id:'farm',ids:['farm','help'],title:'刷野、抓人与帮劣势：规划一条有退路的路线',art:'jarvaniv-official.jpg',scene:'你正在刷向上半区，下路发来求助信号。对手压线很深，但你走过去需要时间。等你到达时，兵线、双方血量和对手位置都可能已经改变。',reason:'抓人机会应放进整条路线里衡量。顺路、队友状态允许、对手有可利用的暴露，这些条件共同支持行动。反过来，单纯看到敌人压线就绕过整片地图，可能错过原本稳定的资源，还把自己暴露给敌方打野。信号是观察的起点，不是必须执行的命令。',example:'如果劣势队友只是在大波兵进塔时无法离开，你可以帮助守住入口或等待反蹲；如果兵线被卡在远处，可以在确认安全后帮助处理，创造回城机会。若双方状态差距大到即使二打一也不可靠，就不应把帮忙自动理解为强行击杀。改变兵线和保护撤退，本身也是帮助。',mistake:'到场后不要因为已经花了时间就一直蹲着。对手后退、关键技能未命中或敌方支援靠近，都可能让窗口结束。提前给行动设一个退出条件，转向附近可用资源或回城。逆风时尤其要避免一次失败抓人接着一次冒险入侵，连续扩大损失。',checks:['机会是否仍会存在于我赶到的时候？','队友实际能做什么，不能做什么？','机会关闭后，我的下一步是什么？']},
 {chapter:'mid',id:'clear',ids:['clear','missing'],title:'线权与游走：清完一波兵，如何使用行动窗口',art:'orianna-official.jpg',scene:'你清完中路兵线，河道暂时无人。你知道应该影响地图，却不确定是支援、做视野还是回城。下一次对手先消失，你又担心不跟过去就会让队友吃亏。',reason:'线权的价值是选择空间，不是强制游走。窗口内能完成的事情取决于剩余状态、移动距离和下一波兵。可以先向一侧靠近观察，但无需为了“做事”深入黑暗区域。回城兑现装备、与打野一起确保入口安全，也都是使用主动权的方式。',example:'对手先消失时，先向可能受影响的队友发信号，再判断路线。如果沿着同一条没有视野的小路追赶，可能被对手反蹲。己方兵线还在塔下时，先处理兵线、通过安全路线回应，通常比直接追踪更可控。若队友附近已经有明确交战且你能及时安全到达，支援价值又会提高。',mistake:'“对手消失就必须跟”忽略了到达顺序和英雄状态。也不要把推线惩罚说成必定等价：对手如果能立刻造成更大威胁，你需要重新组织支援。判断应持续更新，而不是决定一次之后直到行动结束都不再看小地图。',checks:['这个窗口够我完成什么，并安全回线？','对方消失的方向是看见的，还是猜测的？','我到达之后能提供有效人数或技能吗？']},
@@ -46,7 +46,10 @@ function topicHTML(g) {
   if (g.id === 'win') {
     return `<section class="guide-topic" id="win">${heading}${renderWinStudy(g.scene, g.checks)}</section>`;
   }
-  return `<section class="guide-topic" id="${g.id}">${heading}<div class="scenario"><span>具体局面 · 教学情境</span><p>${g.scene}</p></div><h3>先建立判断：为什么这样考虑</h3><p>${g.reason}</p>${g.ids.map(old=>{const a=originalArticles.find(a=>a.id===old);return details[old]?`<div class="merged-note"><h3>${a.title}</h3>${details[old].map((p,i)=>`<p><strong>${a.sections[i]}。</strong>${p}</p>`).join('')}</div>`:''}).join('')}${g.id==='solo'?`<div class="comparison"><figure>${diagram(false)}<figcaption>塔外：仍需评估能否安全送线。</figcaption></figure><figure>${diagram(true)}<figcaption>进塔：争取离开窗口，再检查状态与信息。</figcaption></figure></div>`:''}<h3>条件变了，选择如何变化</h3><p>${g.example}</p>${['farm','vision','rotation'].includes(g.id)?`<figure class="book-art"><img src="assets/${g.art}" alt="Riot Games 官方专题美术" loading="lazy"><figcaption>官方美术 · 氛围配图，不表示案例中敌人的位置</figcaption></figure>`:''}<h3>常见误区与复盘方法</h3><p>${g.mistake}</p><div class="takeaway"><p class="eyebrow">下次遇到，先检查</p><ul>${g.checks.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>`}
+  if (g.id === 'solo') {
+    return `<section class="guide-topic" id="solo">${heading}${renderSoloStudy(g.scene, g.checks)}</section>`;
+  }
+  return `<section class="guide-topic" id="${g.id}">${heading}<div class="scenario"><span>具体局面 · 教学情境</span><p>${g.scene}</p></div><h3>先建立判断：为什么这样考虑</h3><p>${g.reason}</p>${g.ids.map(old=>{const a=originalArticles.find(a=>a.id===old);return details[old]?`<div class="merged-note"><h3>${a.title}</h3>${details[old].map((p,i)=>`<p><strong>${a.sections[i]}。</strong>${p}</p>`).join('')}</div>`:''}).join('')}<h3>条件变了，选择如何变化</h3><p>${g.example}</p>${['farm','vision','rotation'].includes(g.id)?`<figure class="book-art"><img src="assets/${g.art}" alt="Riot Games 官方专题美术" loading="lazy"><figcaption>官方美术 · 氛围配图，不表示案例中敌人的位置</figcaption></figure>`:''}<h3>常见误区与复盘方法</h3><p>${g.mistake}</p><div class="takeaway"><p class="eyebrow">下次遇到，先检查</p><ul>${g.checks.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>`}
 function bookToc(doc) {
   return doc.groups.map(group => `
     <a href="${docLink(doc.id, group.id)}" data-jump="${group.id}">${group.title.split('：')[0]}</a>
@@ -59,6 +62,10 @@ function handbook(doc) {
   const isGeneral = doc.id === 'all';
   const laneName = isGeneral ? '通用基础' : roles.find(role => role.id === doc.id).name;
   const contents = bookToc(doc);
+  const versionNote = {
+    all: '兵线与回城、信息与风险、地图资源交换、胜利条件图文更新于 2026-12-02',
+    top: '单杀之后的拆塔判断图文更新于 2026-12-02，其余小节整理于 2026-11-12'
+  }[doc.id] || '内容整理于 2026-11-12';
   const positionLabel = isGeneral ? '选择位置' : '切换位置';
   return `
     <section id="intro" class="book-cover" style="--cover-art:url('assets/${doc.art}')">
@@ -79,7 +86,7 @@ function handbook(doc) {
         <section class="sources"><h2>继续阅读</h2>
           ${isGeneral ? '<button data-choose-role>选择你的位置</button>' : `<p><a href="${docLink('all')}">读通用思路</a></p><button data-choose-role>阅读其他位置</button>`}
           <p class="source-note">基础规则参考 <a href="https://www.leagueoflegends.com/en-us/how-to-play/">Riot 官方入门说明</a>。<a href="assets/credits.html">美术来源与署名</a></p>
-          <p class="version-note">适用于召唤师峡谷常规对局 · ${isGeneral ? '兵线与回城、信息与风险、地图资源交换、胜利条件图文更新于 2026-12-02' : '内容整理于 2026-11-12'} · 最后专业审核尚未完成。</p>
+          <p class="version-note">适用于召唤师峡谷常规对局 · ${versionNote} · 最后专业审核尚未完成。</p>
           <details class="correction"><summary>记录内容纠错意见</summary><p>请写明小标题、问题与建议依据。记录将下载到本机。</p><textarea id="book-feedback" aria-label="内容纠错意见"></textarea><button id="book-download">下载纠错记录</button></details>
         </section>
       </article>
@@ -155,6 +162,7 @@ function renderReading(id = 'all', section = '') {
       bindExchangeFigure();
       bindWinFigure();
     }
+    if (doc.id === 'top') bindSoloFigure();
     readingSection = '';
   }
   document.title = `${doc.title} · 峡谷思路志`;
